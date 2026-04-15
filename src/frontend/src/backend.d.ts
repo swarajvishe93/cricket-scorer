@@ -1,0 +1,23 @@
+import type { Principal } from "@icp-sdk/core/principal";
+export interface Some<T> {
+    __kind__: "Some";
+    value: T;
+}
+export interface None {
+    __kind__: "None";
+}
+export type Option<T> = Some<T> | None;
+export interface MatchState {
+    overs: bigint;
+    runs: bigint;
+    wickets: bigint;
+    balls: bigint;
+}
+export interface backendInterface {
+    addRuns(n: bigint): Promise<void>;
+    addWicket(): Promise<void>;
+    bowlBall(): Promise<void>;
+    getMatchState(): Promise<MatchState>;
+    removeWicket(): Promise<void>;
+    resetMatch(): Promise<void>;
+}

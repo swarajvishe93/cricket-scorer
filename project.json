@@ -1,0 +1,20 @@
+{
+  "overview": "A mobile-first cricket score tracker for casual match keeping. Quickly log runs, track balls and overs, count wickets, and reset the match — all with large tap-friendly controls on a single screen.",
+  "features": [
+    "Quick-tap run buttons: +1, +2, +3, +4, +6 runs",
+    "Automatic over tracking (every 6 balls = new over)",
+    "Wickets counter with increment and decrement",
+    "Overs display in O.B format (e.g. 2.3)",
+    "One-tap match reset with confirmation",
+    "Mobile-first portrait layout with large readable score display"
+  ],
+  "category": "tool",
+  "tags": [
+    "cricket",
+    "sports",
+    "score-tracker",
+    "calculator",
+    "mobile"
+  ],
+  "last_updated": "2026-04-15T19:19:52.335Z"
+}

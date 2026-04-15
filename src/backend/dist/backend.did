@@ -1,0 +1,15 @@
+type MatchState = 
+ record {
+   balls: nat;
+   overs: nat;
+   runs: nat;
+   wickets: nat;
+ };
+service : {
+  addRuns: (n: nat) -> ();
+  addWicket: () -> ();
+  bowlBall: () -> ();
+  getMatchState: () -> (MatchState) query;
+  removeWicket: () -> ();
+  resetMatch: () -> ();
+}
